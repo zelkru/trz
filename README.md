@@ -33,4 +33,6 @@ pnpm dev
 
 `pnpm test` runs the tests, `pnpm build` writes a static site to `dist/`. Set `SITE_URL` when building to add canonical links, share images and a sitemap.
 
+Live at [trz.euxora.net](https://trz.euxora.net), on Cloudflare. To deploy, build with `SITE_URL=trz.euxora.net`, then run `pnpm dlx wrangler deploy`.
+
 Built with TypeScript, Vite, WebGL and Canvas. No framework.
