@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-description="homeDescription" data-title="homeTitle">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>trz: one image, three parts, zero seams</title>
+    <meta name="description" content="Cut a wide image into parts that line up to the pixel and download them in 4K. Nothing is uploaded." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="trz" />
+    <meta property="og:title" content="trz: one image, three parts, zero seams" />
+    <meta property="og:description" content="Cut a wide image into parts that line up to the pixel and download them in 4K. Nothing is uploaded." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Spanish visitors wait for the translated text; the timer covers a failed load.
+      (() => {
+        const root = document.documentElement;
+        let lang;
+        try { lang = localStorage.getItem("trz-lang"); } catch {}
+        lang ||= navigator.languages.find((tag) => /^(en|es)\b/i.test(tag)) || "en";
+        if (!/^es/i.test(lang)) return;
+        root.classList.add("wait");
+        setTimeout(() => root.classList.remove("wait"), 1500);
+      })();
+    </script>
+    <style>.wait body { visibility: hidden; } html { background: #000; }</style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "trz",
+        "description": "Cut a wide image into parts that line up to the pixel and download them in 4K. Nothing is uploaded.",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": ["en", "es"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script type="module" src="/src/landing.ts"></script>
+  </head>
+  <body class="landing">
+    <main>
+      <div class="sky joined" id="sky">
+        <canvas id="horizon" aria-hidden="true"></canvas>
+        <h1><span data-t="home1">One image.</span> <span data-t="home2">Three parts.</span> <span data-t="home3">Zero seams.</span></h1>
+        <button class="toggle" id="toggle" type="button"><span id="toggle-icon" aria-hidden="true"></span><span id="toggle-label">Make the cut</span></button>
+      </div>
+      <div class="foot">
+        <a class="brand" href="/" data-label="home" aria-label="trz, home">
+          <svg viewBox="5 5 22 22" aria-hidden="true"><path d="M11 7.340v17.320a10 10 0 0 1 0-17.320z" /><path d="M13 6.460h6v19.080h-6z" /><path d="M21 7.340a10 10 0 0 1 0 17.320z" /></svg>
+          trz
+        </a>
+        <p data-t="homeNote">In 4K, right in your browser. Nothing is uploaded.</p>
+        <button class="lang" id="lang" type="button" aria-label="Cambiar a español"></button>
+        <a class="button" href="/cut/" data-t="homeAction">Cut an image</a>
+      </div>
+    </main>
+  </body>
+</html>
