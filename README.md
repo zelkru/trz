@@ -36,3 +36,7 @@ pnpm dev
 Live at [trz.euxora.net](https://trz.euxora.net). Every push to `main` deploys to Vercel once the tests pass.
 
 Built with TypeScript, Vite, WebGL and Canvas. No framework.
+
+## License
+
+[MIT](LICENSE)

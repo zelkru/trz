@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Cut wide images into seamless 4K slides, right in your browser.",
+  "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@12.4.1",
   "engines": {
