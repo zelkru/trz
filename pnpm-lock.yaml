@@ -167,14 +167,14 @@ importers:
   .:
     devDependencies:
       '@fontsource-variable/geist':
-        specifier: ^6.0.2
-        version: 6.0.2
+        specifier: 6.0.1
+        version: 6.0.1
       '@fontsource-variable/geist-mono':
-        specifier: ^6.0.2
-        version: 6.0.2
+        specifier: 6.0.1
+        version: 6.0.1
       lucide-static:
-        specifier: ^1.97.0
-        version: 1.97.0
+        specifier: 1.96.0
+        version: 1.96.0
       typescript:
         specifier: ^7.1.2
         version: 7.1.2
@@ -187,11 +187,11 @@ importers:
 
 packages:
 
-  '@fontsource-variable/geist-mono@6.0.2':
-    resolution: {integrity: sha512-RP9ishAvx0A6oybL9Xw+r/BmeQH7uxGfstap9KNO9UkXc4Ces+yRRoO8vW+GgFl3juKSOE0rqUGarwi07ymJPw==}
+  '@fontsource-variable/geist-mono@6.0.1':
+    resolution: {integrity: sha512-Co7agl6kVwqt2vxr8w+FNJ00PeGAwctARJOR4zEVJfQwRxIl88ZZ65CmnUhDABkdnWKF3JLh1hLUYXQCiBc8JA==}
 
-  '@fontsource-variable/geist@6.0.2':
-    resolution: {integrity: sha512-3yIXCMJPy8zaLUpfw8CryHR5iM+QsVJ56BkYwpU603p3d/9m8IigayEo14uWswYzgs13+pZ3Z22BHyWCj/AdXA==}
+  '@fontsource-variable/geist@6.0.1':
+    resolution: {integrity: sha512-4/ativG71vj54y7bqfHT6PvSzTmKAIQSg8h9ESi0PeSIdCzwrlrcGW/H9P3yE9UkJ3V1ef6U5XSqrZyKzYzgYw==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -569,8 +569,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lucide-static@1.97.0:
-    resolution: {integrity: sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A==}
+  lucide-static@1.96.0:
+    resolution: {integrity: sha512-xjj8LLed8VFbH0iG45D7SCUkA/kZbGWP0vCwsufIeZE2TaGMJ4b8yKMY6dguauvTaNpliK1ofjAfiIuHY0USzQ==}
 
   magic-string@1.5.4:
     resolution: {integrity: sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw==}
@@ -721,9 +721,9 @@ packages:
 
 snapshots:
 
-  '@fontsource-variable/geist-mono@6.0.2': {}
+  '@fontsource-variable/geist-mono@6.0.1': {}
 
-  '@fontsource-variable/geist@6.0.2': {}
+  '@fontsource-variable/geist@6.0.1': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
@@ -941,7 +941,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lucide-static@1.97.0: {}
+  lucide-static@1.96.0: {}
 
   magic-string@1.5.4:
     dependencies:
